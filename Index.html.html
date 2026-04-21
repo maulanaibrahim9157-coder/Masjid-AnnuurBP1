@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Masjid An-Nuur</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body {
+      background: #f5f5f5;
+    }
+
+    /* Navbar */
+    .navbar {
+      position: fixed;
+      top: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #0b3d2e;
+      padding: 15px 40px;
+      border-radius: 50px;
+      display: flex;
+      gap: 25px;
+      align-items: center;
+      color: white;
+      z-index: 1000;
+    }
+
+    .navbar a.active {
+      background: #1abc9c;
+      padding: 10px 20px;
+      border-radius: 25px;
+    }
+
+    .navbar a {
+      color: white;
+      text-decoration: none;
+      padding: 10px 20px;
+      border-radius: 25px;
+      transition: all 0.3s ease; /* ini kunci animasi */
+    }
+
+    .donasi {
+      padding: 10px 20px;
+      border-radius: 25px;
+    }
+
+    /* Hero */
+    .hero {
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+                  url('Annuur2.jpeg');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      padding: 80px;
+      color: white;
+    }
+
+    .hero-content {
+      max-width: 600px;
+    }
+
+    .hero h1 {
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      margin-bottom: 25px;
+      line-height: 1.6;
+    }
+
+    .btn {
+      background: #1abc9c;
+      padding: 12px 25px;
+      border-radius: 30px;
+      color: white;
+      text-decoration: none;
+    }
+
+    /* Stats */
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
+      padding: 40px;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      text-align: center;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    .card h2 {
+      color: #0b3d2e;
+      margin: 15px 0;
+    }
+
+    /* Berita */
+    .berita {
+      padding: 40px;
+    }
+
+    .berita h2 {
+      margin-bottom: 20px;
+      color: #0b3d2e;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 20px;
+    }
+
+    .big {
+      grid-row: span 2;
+    }
+
+    .news-card {
+      position: relative;
+      border-radius: 15px;
+      overflow: hidden;
+    }
+
+    .news-card img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .overlay {
+      position: absolute;
+      bottom: 0;
+      background: rgba(0,0,0,0.6);
+      color: white;
+      width: 100%;
+      padding: 15px;
+    }
+
+    @media (max-width: 900px) {
+      .stats {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <div class="navbar">
+  <a href="#hero" class="active">BERANDA</a>
+  <a href="#berita">BERITA</a>
+  <a href="#stats">LAYANAN</a>
+  <a href="#keislaman">KEISLAMAN</a>
+  <a href="#galeri">GALERI</a>
+  <a href="#tentang">TENTANG</a>
+  <a href="#donasi" class="donasi">DONASI</a>
+</div>
+
+  <!-- Hero -->
+  <section class="hero" id="hero">
+    <div class="hero-content">
+      <h1>Selamat datang di Masjid An-Nuur Bumi Pertiwi Cilebut</h1>
+      <p>Pusat Keragaman dan persatuan serta layanan agama islam.</p>
+     <a href="#stats" class="btn">Eksplorasi Layanan →</a>
+    </div>
+  </section>
+
+  <!-- Stats -->
+  <section class="stats" id="stats">
+    <div class="card">
+      <h2>Anak Usia SD-SMP</h2>
+      <p>Taman Pendidikan Al-Qur'an</p>
+    </div>
+    <div class="card">
+      <h2>1.2 Miliar</h2>
+      <p>Dana Wakaf</p>
+    </div>
+    <div class="card">
+      <h2>150</h2>
+      <p>Kapasitas Jamaah</p>
+    </div>
+    <div class="card">
+      <h2>9.5 Hektar</h2>
+      <p>Paguyuban Kematian</p>
+    </div>
+  </section>
+
+  <!-- Berita -->
+  <section class="berita" id="berita">
+    <h2>Berita Terbaru</h2>
+    <div class="grid">
+      <div class="news-card big">
+        <img src="Annuur4.jpeg">
+        <div class="overlay">Dewan Kemakmuran Masjid An-Nuur</div>
+      </div>
+
+      <div class="news-card">
+        <img src="https://images.unsplash.com/photo-1509099836639-18ba1795216d">
+        <div class="overlay">Kajian Subuh</div>
+      </div>
+
+      <div class="news-card">
+        <img src="https://images.unsplash.com/photo-1526481280691-3c6f5c7e3e7b">
+        <div class="overlay">Idul Adha 1447 H</div>
+      </div>
+
+      <div class="news-card">
+        <img src="Annuur3.jpeg">
+        <div class="overlay">Khutbah & Shalat Jumat</div>
+      </div>
+
+      <div class="news-card">
+        <img src="Annuur1.jpeg">
+        <div class="overlay">Interior Masjid</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="keislaman" style="padding:40px;">
+  <h2>Keislaman</h2>
+  <p>Konten kajian, artikel islami, dan edukasi.</p>
+</section>
+
+<section id="galeri" style="padding:40px;">
+  <h2>Galeri</h2>
+  <p>Dokumentasi kegiatan masjid.</p>
+</section>
+
+<section id="tentang" style="padding:40px;">
+  <h2>Tentang</h2>
+  <p>Profil Masjid An-Nuur.</p>
+</section>
+
+<section id="donasi" style="padding:40px;">
+  <h2>Donasi</h2>
+  <p>Informasi donasi dan wakaf.</p>
+</section>
+
+<script>
+  const menuLinks = document.querySelectorAll('.navbar a');
+
+  menuLinks.forEach(link => {
+    link.addEventListener('click', function() {
+      // hapus active dari semua
+      menuLinks.forEach(item => item.classList.remove('active'));
+
+      // tambahkan ke yang diklik
+      this.classList.add('active');
+    });
+  });
+</script>
+
+</body>
+</html>
